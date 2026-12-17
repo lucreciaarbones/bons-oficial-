@@ -282,7 +282,7 @@ html { scroll-behavior: smooth; }
   justify-content: center;
   min-height: clamp(440px, 78vh, 820px);     /* la foto ocupa gran parte de la pantalla */
   padding: 56px 0;                 /* sin margen lateral: el cuadro sale pegado al borde */
-  background: url("cool.jpeg") center 30% / cover no-repeat;   /* la foto se ve tal cual */
+  background: url("coolye.jpeg") center 30% / cover no-repeat;   /* la foto se ve tal cual */
 }
 
 /* Cuadro con el título: se desliza desde el borde izquierdo hacia la derecha */
