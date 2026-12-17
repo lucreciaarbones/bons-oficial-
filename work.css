@@ -49,7 +49,7 @@ body {
   line-height: 1;
   color: var(--malva-oscuro);
   text-decoration: none;
-  animation: escribir 3s ease-in-out infinite;   /* cada 3 segundos se vuelve a escribir */
+  animation: escribir 5s ease-in-out infinite;   /* cada 3 segundos se vuelve a escribir */
 }
 @keyframes escribir {
   0%        { clip-path: inset(-10% 100% -10% 0); }
@@ -63,8 +63,10 @@ body {
   border: 1px solid var(--malva);
   border-radius: 2px;
   text-decoration: none;
-  font-size: .95rem;
+  font-size: .78rem;
   font-weight: 400;
+  letter-spacing: .16em;
+  text-transform: uppercase;       /* misma letra que "Portfolio & Works" */
   transition: background .2s, color .2s, border-color .2s, transform .15s;
 }
 .menu nav a:hover { background: var(--malva-oscuro); border-color: var(--malva-oscuro); color: var(--blanco); }
@@ -82,7 +84,7 @@ body {
   min-height: max(600px, calc(100vh - 90px));     /* el fondo ocupa toda la pantalla */
   padding: 24px 0 56px;
   background:
-    url("fondo-index.jpg") center / cover no-repeat,          /* foto de fondo: se adapta a cualquier pantalla */
+    url("fondo-index.jpeg") center / cover no-repeat,          /* foto de fondo: se adapta a cualquier pantalla */
     linear-gradient(135deg, #F7ECEF 0%, #EBD3DA 100%);        /* si la foto no carga, queda este degradé */
 }
 
@@ -105,9 +107,11 @@ body {
 
 .hero h1 {
   margin: 0;
-  font-weight: 600;                 /* negrita: 500 es más suave, 700 más fuerte */
+  font-family: var(--serif);          /* la misma letra del logo y del cartel BONS */
+  font-weight: 400;
+  letter-spacing: -.01em;
   max-width: 15ch;                 /* corta la frase en varias líneas cortas */
-  font-size: clamp(2.3rem, 4.8vw, 4.6rem);
+  font-size: clamp(2.2rem, 4.4vw, 4.2rem);
   line-height: 1.1;
   overflow-wrap: break-word;
   text-shadow: 0 0 14px rgba(251, 246, 247, .85);   /* ayuda a leer si la frase toca la foto */
@@ -116,7 +120,7 @@ body {
 .hero h1 em {
   font-family: var(--serif);
   font-style: italic;
-  font-weight: 600;
+  font-weight: 400;
   color: var(--malva-oscuro);
 }
 
@@ -161,9 +165,11 @@ body {
   color: var(--tinta);
   border: 1px solid var(--tinta);
   border-radius: 2px;
-  font-size: 1.3rem;
+  font-family: var(--sans);        /* misma letra que los botones del menú */
+  font-size: .78rem;
   font-weight: 400;
-  letter-spacing: .1em;
+  letter-spacing: .16em;
+  text-transform: uppercase;
   text-decoration: none;
   transition: background .2s, color .2s, transform .15s;
 }
@@ -180,7 +186,7 @@ body {
   align-items: center;
   padding: 88px var(--lateral);
   background:
-    url("fondo-sobre-mi.jpg") center / cover no-repeat,   /* fondo minimalista: se adapta a cualquier pantalla */
+    url("fondo-index.jpeg") center / cover no-repeat,   /* fondo minimalista: se adapta a cualquier pantalla */
     var(--rosa-claro);
   min-height: 74vh;
   scroll-margin-top: 70px;                                      /* para que el menú fijo no tape el título */
@@ -191,16 +197,17 @@ body {
   font-family: var(--serif);
   font-weight: 400;
   font-size: clamp(2rem, 4vw, 2.8rem);
-  color: var(--malva-oscuro);
+  color:#523045;
 }
-#sobre-mi p { margin: 0 0 18px; }
+#sobre-mi p { margin: 0 0 18px; color: #1b1718; font-weight: 400; }
 .sobre-foto img {
   display: block;
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: top;
-  box-shadow: 14px 14px 0 var(--rosa);
+  box-shadow: 14px 14px 0; 
+  color:#e5dce1;
 }
 
 /* =========================================================
@@ -224,10 +231,10 @@ footer .marca { font-family: var(--serif); font-size: 2.6rem; line-height: 1.05;
   .hero { grid-template-columns: 1fr; }
   .hero-imagen { height: 360px; margin: 0 var(--lateral); }
   .hero-texto { padding-right: var(--lateral); }
-  .menu nav a { padding: 6px 12px; font-size: .85rem; }
+  .menu nav a { padding: 6px 12px; font-size: .7rem; letter-spacing: .12em; }
   #sobre-mi { grid-template-columns: 1fr; }
   .sobre-foto { max-width: 320px; margin-right: 14px; }
-  .boton { padding: 16px 40px; font-size: 1.1rem; }
+  .boton { padding: 16px 40px; font-size: .7rem; letter-spacing: .12em; }
   .logo { font-size: 1.9rem; }
 }
 
@@ -275,7 +282,7 @@ html { scroll-behavior: smooth; }
   justify-content: center;
   min-height: clamp(440px, 78vh, 820px);     /* la foto ocupa gran parte de la pantalla */
   padding: 56px 0;                 /* sin margen lateral: el cuadro sale pegado al borde */
-  background: url("PORTFOLIO.jpg") center 35% / cover no-repeat;   /* la foto se ve tal cual */
+  background: url("cool.jpeg") center 30% / cover no-repeat;   /* la foto se ve tal cual */
 }
 
 /* Cuadro con el título: se desliza desde el borde izquierdo hacia la derecha */
@@ -296,8 +303,8 @@ html { scroll-behavior: smooth; }
 .proyectos {
   padding: 72px var(--lateral) 96px;
   background:
-    url("fondo-sobre-mi.jpg") center 35% / cover no-repeat,   /* el mismo fondo que el inicio */
-    #F9F1F3;
+    url("##") center / cover no-repeat,   /* el mismo fondo que Sobre mí */
+    #ffffff;
 }
 
 .grilla-proyectos {
@@ -365,9 +372,10 @@ html { scroll-behavior: smooth; }
   .menu { gap: 8px; }
   .logo { font-size: 1.6rem; }
   .menu nav { gap: 5px; }
-  .menu nav a { padding: 6px 8px; font-size: .78rem; white-space: nowrap; }
+  .menu nav a { padding: 6px 7px; font-size: .58rem; letter-spacing: .07em; white-space: nowrap; }
   .grilla-proyectos { grid-template-columns: 1fr; }
   .panel-titulo { padding-right: 36px; }
+  .encabezado-pagina { justify-content: flex-start; padding-top: 44px; }   /* en celular el cartel va arriba, sobre el cielo limpio */
 }
 
 @media (prefers-reduced-motion: reduce) {
